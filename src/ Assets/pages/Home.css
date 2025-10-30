@@ -1,0 +1,19 @@
+/* Apply Online (reuses earlier styles) */
+.apply-section { max-width: 1280px; margin: 56px auto; padding: 0 24px; }
+.apply-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.apply-card { text-decoration: none; background: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px; display: flex; align-items: center; gap: 16px; color: #0f172a; box-shadow: none; }
+.apply-text { display: block; color: #165bb8; font-weight: 800; font-size: 22px; line-height: 1.25; }
+
+/* Learning Center */
+.lc { max-width: 1280px; margin: 64px auto 32px auto; padding: 0 24px; }
+.lc__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+
+/* News */
+.news { max-width: 1280px; margin: 48px auto 64px auto; padding: 0 24px; }
+
+@media (max-width: 900px) {
+  .apply-cards { grid-template-columns: 1fr; }
+  .lc__grid { grid-template-columns: 1fr; }
+}
+
+
