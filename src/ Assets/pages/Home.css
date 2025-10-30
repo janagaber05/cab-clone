@@ -1,7 +1,8 @@
 /* Apply Online (reuses earlier styles) */
 .apply-section { max-width: 1280px; margin: 56px auto; padding: 0 24px; }
 .apply-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-.apply-card { text-decoration: none; background: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px; display: flex; align-items: center; gap: 16px; color: #0f172a; box-shadow: none; }
+.apply-card { text-decoration: none; background: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px; display: flex; align-items: center; gap: 16px; color: #0f172a; box-shadow: 0 1px 2px rgba(0,0,0,.04); transition: box-shadow .2s ease, transform .2s ease; cursor: pointer; }
+.apply-card:hover { box-shadow: 0 10px 24px rgba(0,0,0,.08); transform: translateY(-2px); }
 .apply-text { display: block; color: #165bb8; font-weight: 800; font-size: 22px; line-height: 1.25; }
 
 /* Learning Center */

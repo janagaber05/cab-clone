@@ -43,7 +43,12 @@
   border-radius: 8px;
   padding: 12px 22px;
   font-weight: 700;
-  cursor: default;
+  cursor: pointer;
+}
+
+.site-header .hero__button:hover,
+.site-header .hero__button:focus {
+  background-color: #1b68d0;
 }
 
 @media (max-width: 768px) {

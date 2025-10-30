@@ -45,8 +45,13 @@
   color: #ffffff;
   font-size: 16px;
   font-weight: 600;
-  cursor: default;
+  cursor: pointer;
   padding: 6px 0;
+}
+
+.cib-navbar__link:hover,
+.cib-navbar__link:focus {
+  color: #e6f0ff;
 }
 
 @media (max-width: 900px) {
